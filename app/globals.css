@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/* Material 3 dark-first theme with AMOLED black support */
+@theme {
+  --background: #0a0a0f;
+  --foreground: #e8e8ec;
+  --m3-dark: #0f0f17;
+  --m3-surface: #18181b;
+  --m3-surface-variant: #242429;
+  --m3-on-surface: #e8e8ec;
+  --m3-primary: #bb86fc;
+  --m3-primary-container: #2e2d2e;
+  --m3-on-primary: #1e1b22;
+  --m3-secondary: #67e8f9;
+  --m3-on-secondary: #0c4a6e;
+  --m3-tertiary: #f472b6;
+  --m3-on-tertiary: #3f1f2f;
+  --m3-error: #ef4444;
+  --m3-on-error: #ffffff;
+}
+
+:root {
+  --background: #0a0a0f;
+  --foreground: #e8e8ec;
+  --m3-dark: #0f0f17;
+  --m3-surface: #18181b;
+  --m3-surface-variant: #242429;
+  --m3-on-surface: #e8e8ec;
+  --m3-primary: #bb86fc;
+  --m3-primary-container: #2e2d2e;
+  --m3-on-primary: #1e1b22;
+  --m3-secondary: #67e8f9;
+  --m3-on-secondary: #0c4a6e;
+  --m3-tertiary: #f472b6;
+  --m3-on-tertiary: #3f1f2f;
+  --m3-error: #ef4444;
+  --m3-on-error: #ffffff;
+}
+
+/* AMOLED black mode - pure black for OLED screens */
+.amoled-mode {
+  --background: #000000;
+  --m3-dark: #000000;
+}
+
+/* Utility classes */
+@layer utilities {
+  .bg-amoled {
+    background-color: #000000 !important;
+  }
+  .text-on-surface {
+    color: var(--m3-on-surface) !important;
+  }
+  .bg-background {
+    background-color: var(--background) !important;
+  }
+  .text-foreground {
+    color: var(--foreground) !important;
+  }
+}
